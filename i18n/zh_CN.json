@@ -31,6 +31,8 @@
   "strokeDuplicate": "复制所选笔迹",
   "strokeDeselect": "完成选择",
   "settings": "手写设置",
+  "settingShowFloatingButton": "在此设备显示浮动按钮",
+  "settingShowFloatingButtonHint": "隐藏后，桌面端仍可使用顶栏按钮或「手写批注」命令。移动端可在此重新开启。",
   "settingOnlyStylus": "仅触控笔可书写（手指滚动/防误触）",
   "settingOnlyStylusHint": "开启后，手写模式下手指触摸用于滚动页面，只有 Apple Pencil 等触控笔能落笔",
   "settingDoubleTap": "Apple Pencil 双击切换钢笔/橡皮",

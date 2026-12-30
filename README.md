@@ -13,7 +13,7 @@ Handwrite on SiYuan documents with **Apple Pencil / a stylus**: a GoodNotes-styl
 - **Undo / redo** — toolbar buttons (plus `Ctrl+Z` / `Ctrl+Shift+Z` on desktop), up to 100 steps.
 - **Palm rejection** — in drawing mode fingers scroll the page and only a stylus can draw (toggleable in settings).
 - **Apple Pencil double-tap** — quickly double-tap the page with the pencil to switch pen ↔ eraser (toggleable).
-- **Floating toolbar** — draggable handle + palette with position memory; desktop also gets a top-bar button.
+- **Floating toolbar** — draggable handle and palette with position memory. Toggle **Show floating button on this device** in the plugin settings to hide or restore the handle. On desktop, the top bar and Pencil Annotation command remain available.
 - **Export** — composite strokes to PNG (white or transparent background), save to assets, optionally insert into the document.
 - **English & Simplified Chinese UI**.
 
