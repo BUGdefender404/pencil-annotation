@@ -110,7 +110,9 @@ export default class PencilAnnotationPlugin extends Plugin {
             onAction: (action) => this.onPaletteAction(action),
             onHandleActivate: () => this.toggleMode(),
         });
-        this.palette.setMode(false); // shows the floating handle as entry point
+        // Keep the desktop preference from hiding the entry point on a tablet.
+        this.palette.handle.hidden = session.showFloatingButton === false;
+        this.palette.setMode(false);
 
         if (["desktop", "desktop-window", "browser-desktop"].includes(getFrontend())) {
             this.addTopBar({
@@ -308,6 +310,7 @@ export default class PencilAnnotationPlugin extends Plugin {
     private persistSession() {
         saveSession({
             tool: this.config.tool,
+            showFloatingButton: !this.palette.handle.hidden,
             penColor: this.config.penColor,
             penWidth: this.config.penWidth,
             hlColor: this.config.hlColor,
@@ -469,6 +472,10 @@ export default class PencilAnnotationPlugin extends Plugin {
             return input;
         };
 
+        row(this.t("settingShowFloatingButton"), this.t("settingShowFloatingButtonHint"),
+            mkCheckbox(() => !this.palette.handle.hidden, (v) => {
+                this.palette.handle.hidden = !v;
+            }));
         row(this.t("settingOnlyStylus"), this.t("settingOnlyStylusHint"),
             mkCheckbox(() => this.overlaySettings.onlyStylus, (v) => {
                 this.overlaySettings.onlyStylus = v;

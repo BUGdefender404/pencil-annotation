@@ -47,6 +47,7 @@ export function saveSettings(plugin: Plugin, settings: PencilSettings): void {
 /** Per-device session state: active tool + last used colors/widths. */
 export interface SessionConfig {
     tool: string;
+    showFloatingButton?: boolean;
     penColor?: string;
     penWidth?: number;
     hlColor?: string;

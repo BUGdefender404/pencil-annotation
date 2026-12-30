@@ -31,6 +31,8 @@
   "strokeDuplicate": "Duplicate selected stroke",
   "strokeDeselect": "Done",
   "settings": "Pencil Annotation Settings",
+  "settingShowFloatingButton": "Show floating button on this device",
+  "settingShowFloatingButtonHint": "On desktop, use the top bar or the Pencil Annotation command. On mobile, turn this back on here to restore the button.",
   "settingOnlyStylus": "Only stylus draws (finger scrolls / palm rejection)",
   "settingOnlyStylusHint": "When on, finger touches scroll the page and only a stylus such as Apple Pencil can draw",
   "settingDoubleTap": "Apple Pencil double-tap toggles pen/eraser",
